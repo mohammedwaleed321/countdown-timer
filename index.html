@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>countdown timer</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="input" id="enter">
+                <label for="seconds">Enter seconds</label>
+                <br>
+                <input id="seconds-value" name="seconds-value" type="number">
+                <br>
+                <label for="minutes">Enter minutes</label>
+                <br>
+                <input id="minutes-value" name="minutes-value" type="number">
+                <br>
+                <button onclick="checking()">enter</button>
+            </div>
+            <div class="timer" id="time">
+                <h1>countdown timer</h1>
+                <h1><span id="minutes-displayer">00</span>:<span id="seconds-displayer">00</span></h1>
+                <button onclick="reset()">reset</button>
+                <button onclick="stoptimer()">stop</button>
+            </div>
+        </div>
+        <script src="script.js">
+        </script>
+    </body>
+</html>
